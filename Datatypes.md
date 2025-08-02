@@ -1,6 +1,6 @@
 Datatypes that are exclusive to AHSL and are not present on luau:
 
-## Mouse: Player:GetMouse()
+# Mouse: Player:GetMouse()
 | Name | Type | Description |
 |-|-|-|
 type | string | The type of the datatype, always "Mouse"
@@ -17,7 +17,7 @@ ViewSizeY | number | The height of the screen view in pixels
 X | number | The X position of the mouse on the screen
 Y | number | The Y position of the mouse on the screen
 
-## KeyBinding: BindingService.BindPress(...), BindingService.BindLongPress(...)
+# KeyBinding: BindingService.BindPress(...), BindingService.BindLongPress(...)
 | Name | Type | Description |
 |-|-|-|
 type | string | The type of the datatype, always "KeyBinding"
