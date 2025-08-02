@@ -1,6 +1,6 @@
 Datatypes that are exclusive to AHSL and are not present on luau:
 
-# Mouse: Player:GetMouse()
+## Mouse: Player:GetMouse()
 | Name | Type | Description |
 |-|-|-|
 type | string | The type of the datatype, always "Mouse"
