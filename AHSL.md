@@ -1,0 +1,1 @@
+AHSL is a custom scripting language inspired by LuaU which is available for use inside Admin House. This language extends the capabilities of what could previously be done.
