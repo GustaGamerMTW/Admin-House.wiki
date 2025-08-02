@@ -10,7 +10,7 @@ Hit | CFrame | The 3D world position where the mouse is pointing
 Icon | string | The mouse cursor icon
 Origin | CFrame | The origin point of the mouse ray
 Target | Instance | The object the mouse is pointing at
-TargetSurface | EnumItem | The Enum.NormalId (surface) of the target being pointed at
+TargetSurface | Enum.NormalId | The Enum.NormalId (surface) of the target being pointed at
 TargetFilter | Instance | Object & its descendants the mouse should ignore when raycasting
 ViewSizeX | number | The width of the screen view in pixels
 ViewSizeY | number | The height of the screen view in pixels
