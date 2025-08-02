@@ -2,6 +2,7 @@ Datatypes that are exclusive to AHSL and are not present on luau:
 
 # Mouse
 Player:GetMouse(): Mouse  
+  
 **Details**
 | Name | Type | Description |
 |-|-|-|
@@ -22,6 +23,7 @@ Y | number | The Y position of the mouse on the screen
 # KeyBinding
 BindingService.BindPress(...): KeyBinding  
 BindingService.BindLongPress(...): KeyBinding  
+  
 **Details**
 | Name | Type | Description |
 |-|-|-|
