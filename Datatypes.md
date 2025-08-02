@@ -20,8 +20,8 @@ X | number | The X position of the mouse on the screen
 Y | number | The Y position of the mouse on the screen
 
 # KeyBinding
-BindingService.BindPress(...): KeyBinding
-BindingService.BindLongPress(...): KeyBinding
+BindingService.BindPress(...): KeyBinding,
+BindingService.BindLongPress(...): KeyBinding,
 ***
 | Name | Type | Description |
 |-|-|-|
