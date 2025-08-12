@@ -249,7 +249,7 @@ BindLongPress | function(Enum.KeyCode, Function, Duration?): [KeyBinding](https:
 # Functions
   
 ## unpack(table)
-**Converts an array into a tuple: {true,0,"!"} -> true,0,"!" **
+**Converts an array into a tuple: {true,0,"!"} -> true,0,"!"**
 _Tuples are barely supported in AHSL so avoid using them_
 ## tonumber(any)
 **Converts a value into the equivalent number or nil if not possible**
@@ -299,3 +299,48 @@ _Aliases: warn, warning_
 ## Error(message)
 **Halts execution of the current code with the given error message**
 _Aliases: error_
+## GetPlayerByName(Username)
+**Returns a Player in the same server with given Username**
+## GetPlayerById(UserId)
+**Returns  a Player in the same server with given UserId**
+## GetAllPlayers()
+**Returns an array with every active player in the server**
+## GetPlayersFromAdonis(string)
+**Returns an array of players using Adonis, like 'all' or 'others'**
+## GetChild(Instance, Name, Recursive)
+**Equivalent to Instance:FindFirstChild**
+## GetChildOfClass(Instance, ClassName)
+**Equivalent to Instance:FindFirstChildOfClass**
+## WaitForChild(Instance, Name, Timeout)
+**Equivalent to Instance:WaitForChild**
+## GetChildren(Instance)
+**Equivalent to Instance:GetChildren, this will not return restricted Instances (Instances that cannot be accessed by AHSL)**
+## GetDescendants(Instance)
+**Equivalent to Instance:GetDescendants, this will not return restricted Instances (Instances that cannot be accessed by AHSL)**
+## ClearAllChildren(Instance)
+**Equivalent to Instance:ClearAllChildren, this will not deleted restricted or undestroyable Instances**
+## IsA(Instance, Class)
+**Equivalent to Instance:IsA**
+## Destroy(Instance)
+**Equivalent to Instance:Destroy**
+## Clone(Instance)
+**Equivalent to Instance:Clone, after using you have 5 seconds to parent the clone to something**
+## Set(Instance, Property, Value)
+**Equivalent to `Instance[Property] = Value`**
+## Get(Instance, Property)
+**Equivalent to `Instance[Property]`**
+## Wait(Duration)
+**Waits until the time equal or higher than Duration has passed, equivalent to task.wait**
+_Aliases: wait_
+## type(value)
+**Returns the lua-type of the value, values that aren't from vanilla lua get considered as 'userdata'**
+## typeof(value)
+**Returns the type of the value**
+## loadstring(string)
+**Runs AHSL code by using the string**
+## pcall(function, ...)
+**Runs the function with the given args in a protected environment safe from errors, this function returns success (boolean) and any other args returned by the function**
+## spawn(function)
+**'Spawns' a function in a new coroutine so that the current code and the function can run at the same time. Equivalent to task.spawn**
+## RegisterAdonisCommand(Command, ParameterCount, function)
+**Creates a custom Adonis command which triggers the function whenever it is used**
