@@ -57,8 +57,16 @@ _Aliases: game, DataModel_
   
 _Taken from [Creator Hub - PhysicalProperties](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties)_  
 **The [PhysicalProperties](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties) data type describes several physical properties of a [BasePart](https://create.roblox.com/docs/reference/engine/classes/BasePart): [Density](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties#Density), [Elasticity](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties#Elasticity), and [Friction](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties#Friction). It is used in the similarly-named [BasePart.CustomPhysicalProperties](https://create.roblox.com/docs/reference/engine/classes/BasePart#CustomPhysicalProperties) property.**
-
+  
 ## Rect: table
-
+  
 _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine/datatypes/Rect)_  
 **Rect describes a rectangle on a 2D plane. It is constructed using two corners, either two [Vector2](https://create.roblox.com/docs/reference/engine/datatypes/Vector2) positions or four numbers**
+  
+# task: table
+  
+**This custom task library is similar to roblox's task library, but only contains spawn and wait::**
+| Name | Type | Description |
+|-|-|-|
+spawn | function | Takes in a function and 'spawns' it in a new coroutine
+wait | function | Takes a number and waits until the time equal or higher to the number has passed
