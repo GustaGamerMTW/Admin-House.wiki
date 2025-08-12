@@ -246,3 +246,20 @@ GetPartsWithIndex | function(Number) | Returns a table with every part that has 
 BindPress | function(Enum.KeyCode, Function): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed
 BindLongPress | function(Enum.KeyCode, Function, Duration?): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed for a minimum amount of time
   
+# Functions
+  
+## unpack(table)
+**Converts an array into a tuple: {true,0,"!"} -> true,0,"!" **
+_Tuples are barely supported in AHSL so avoid using them_
+## tonumber(any)
+**Converts a value into the equivalent number or nil if not possible**
+## tostring(any)
+**Converts a value into the equivalent string or nil if not possible**
+## tick()
+**Gets the current 'tick' time, this WILL return inaccurate results, use workspace:GetServerTimeNow() or os.time()**
+## GetRanks(Player)
+**Gets information about a Player in a dictionary:**
+| AdminLevel | int: 0 to 10 |
+| AdminLevel | int: 0 to 10 |
+| AdminLevel | int: 0 to 10 |
+| AdminLevel | int: 0 to 10 |
