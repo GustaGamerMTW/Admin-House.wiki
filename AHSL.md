@@ -186,7 +186,7 @@ GetUsedLimits | function() | Returns a Dictionary representing your usage on eve
   
 ## Datastore: table
   
-_This library requires [API Expansion](https://www.roblox.com/game-pass/1061803669/) to work_
+_This library requires [API Expansion](https://www.roblox.com/game-pass/1061803669/) to work_  
 **AHSL's datastore library which allows you to save/load data**
 | Name | Type | Description |
 |-|-|-|
@@ -197,7 +197,7 @@ _Note that these datastores are custom AHSL datastores, they use '.' instead of 
   
 ## Http: table
   
-_This library requires [API Expansion](https://www.roblox.com/game-pass/1061803669/) to work_
+_This library requires [API Expansion](https://www.roblox.com/game-pass/1061803669/) to work_  
 **AHSL's http library which allows you to run HTTP requests and JSON operations**
 | Name | Type | Description |
 |-|-|-|
@@ -210,7 +210,7 @@ Post | function(URL, Data: string, ContentType?: Enum.HttpContentType, Compress?
   
 ## Tween: table
   
-_This library requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/) to work_
+_This library requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/) to work_  
 **AHSL's tween library which allows you to tween objects**
 | Name | Type | Description |
 |-|-|-|
