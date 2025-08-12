@@ -70,3 +70,13 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 |-|-|-|
 spawn | function | Takes in a function and 'spawns' it in a new coroutine
 wait | function | Takes a number and waits until the time equal or higher to the number has passed
+
+# math: table
+**AHSL's math library contains every function/value from Roblox's math library + 4 custom ones:**
+| Name | Type | Description |
+|-|-|-|
+add | function | Adds all the given values together
+subtract | function | Subtracts all the given values together
+multiply | function | Multiplies all the given values together
+divide | function | Divides all the given values together
+... | function, number | [Roblox's math library](https://create.roblox.com/docs/reference/engine/libraries/math)
