@@ -6,6 +6,7 @@ AHSL is a custom scripting language inspired by LuaU which is available for use 
 - AHSL does not support functions that use 'self'
 - Instances in AHSL do not support Tags or Attributes
 - AHSL does not support 'export','do','type', and 'repeat until' loops
+- AHSL Source Code does not use loadstring by any circumstance, AHSL is a custom scripting language written from scratch
   
 # Datatypes
 Datatypes that are exclusive to AHSL and are not present on luau:
