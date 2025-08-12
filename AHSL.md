@@ -258,7 +258,9 @@ _Tuples are barely supported in AHSL so avoid using them_
 ## tick()
 **Gets the current 'tick' time, this WILL return inaccurate results, use workspace:GetServerTimeNow() or os.time()**
 ## GetRanks(Player)
-**Gets information about a Player in a dictionary:**
+**Gets information about a Player in a dictionary:**  
+| Name | Value |
+|-|-|-|
 | AdminLevel | int: 0 to 10 |
 | AdminRank | string: Unknown/Player/Admin/VIP Owner/Trial Staff/Staff/Head Staff/Developer Candidate/Developer |
 | TrueAdminRank | string: Adonis's rank name/Unknown |
