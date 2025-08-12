@@ -217,3 +217,32 @@ _This library requires [Extra Features Expansion](https://www.roblox.com/game-pa
 Create | function(Instance, TweenInfo, Properties) | Creates a Tween Table with Play and Cancel functions
 
 _Example: Tween.Create(Part, TweenInfo.new(), {Position = Part2.Position}).Play()_
+  
+## NPC: table
+  
+_This library requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/) to work_  
+**AHSL's NPC library which allows you to create NPCs with pathfinding**
+| Name | Type | Description |
+|-|-|-|
+Create | function(RigType: string, Position, NPCName) | Creates an NPC
+WalkToPosition | function(NPC, Position, [AgentParameters?](https://create.roblox.com/docs/reference/engine/classes/PathfindingService#CreatePath), KeepTrying?) | Attempts to make the NPC walk to the desired Position, with optional AgentParameters and optional KeepTrying boolean
+  
+## PartIndexing: table
+  
+_This library requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/) to work_  
+**PartIndexing library which allows you to access directly PartIndexing which Adonis uses**
+| Name | Type | Description |
+|-|-|-|
+IndexPart | function(Part, Number) | Gives the Part an index
+GetIndexInPart | function(Part) | Returns the index of the given part or 0 if none
+GetPartsWithIndex | function(Number) | Returns a table with every part that has the given index
+  
+
+## BindingService: table
+  
+**AHSL's custom BindingService which allows you to bind hotkeys to certain functions**
+| Name | Type | Description |
+|-|-|-|
+BindPress | function(Enum.KeyCode, Function): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed
+BindLongPress | function(Enum.KeyCode, Function, Duration?): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed for a minimum amount of time
+  
