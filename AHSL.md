@@ -215,4 +215,5 @@ _This library requires [Extra Features Expansion](https://www.roblox.com/game-pa
 | Name | Type | Description |
 |-|-|-|
 Create | function(Instance, TweenInfo, Properties) | Creates a Tween Table with Play and Cancel functions
+
 _Example: Tween.Create(Part, TweenInfo.new(), {Position = Part2.Position}).Play()_
