@@ -260,6 +260,8 @@ _Tuples are barely supported in AHSL so avoid using them_
 ## GetRanks(Player)
 **Gets information about a Player in a dictionary:**
 | AdminLevel | int: 0 to 10 |
-| AdminLevel | int: 0 to 10 |
-| AdminLevel | int: 0 to 10 |
-| AdminLevel | int: 0 to 10 |
+| AdminRank | string: Unknown/Player/Admin/VIP Owner/Trial Staff/Staff/Head Staff/Developer Candidate/Developer |
+| TrueAdminRank | string: Adonis's rank name/Unknown |
+| Trusted | boolean |
+| Perm | boolean: Permanent Admin Status |
+| PermType | string: None/Purchased/Gifted/Blacklisted |
