@@ -35,25 +35,25 @@ type | string | The type of the datatype, always "KeyBinding"
 Active | boolean | Determines if the function is still binded
 Unbind | function(self) | Unbinds the key to the function
 Fire | function(self) | Triggers the function as if the key was pressed
-
+  
 # Values
-
+  
 ## Documentation: table
-
-**Contains data about every Instance you can access/create along with their accessible properties, events, functions and special attributes. This value is equivalent to [AHSLObjectsAndProperties.json](https://github.com/GustaGamerMTW/Admin-House/blob/main/AHSLObjectsAndProperties.json)**
-
+  
+**Contains data about every Instance you can access/create along with their accessible properties, events, functions and special attributes. This value is equivalent to [AHSLObjectsAndProperties.json](https://github.com/GustaGamerMTW/Admin-House/blob/main/AHSLObjectsAndProperties.json)**  
+  
 ## Workspace: Workspace
-
-**Workspace is a container which holds all physical objects in the server, such as player characters, parts, etc.**
-_Aliases: workspace, WorldRoot_
-
+  
+**Workspace is a container which holds all physical objects in the server, such as player characters, parts, etc.**  
+_Aliases: workspace, WorldRoot_  
+  
 ## Game: DataModel
-
-**Game is the container which stores every¹ Instance in the game, you can also read useful information about the game in this object's properties**
-_¹Instances parented to nil do not have game as it's top ancestor, this usually happens to destroyed Instances_
-_Aliases: game, DataModel_
-
+  
+**Game is the container which stores every¹ Instance in the game, you can also read useful information about the game in this object's properties**  
+_¹Instances parented to nil do not have game as it's top ancestor, this usually happens to destroyed Instances_  
+_Aliases: game, DataModel_  
+  
 ## PhysicalProperties: table
-
+  
 _Taken from [Creator Hub - PhysicalProperties](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties)_
 **The [PhysicalProperties](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties) data type describes several physical properties of a [BasePart](https://create.roblox.com/docs/reference/engine/classes/BasePart): [Density](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties#Density), [Elasticity](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties#Elasticity), and [Friction](https://create.roblox.com/docs/reference/engine/datatypes/PhysicalProperties#Friction). It is used in the similarly-named [BasePart.CustomPhysicalProperties](https://create.roblox.com/docs/reference/engine/classes/BasePart#CustomPhysicalProperties) property.**
