@@ -267,3 +267,35 @@ _Tuples are barely supported in AHSL so avoid using them_
 | Trusted | boolean |
 | Perm | boolean: Permanent Admin Status |
 | PermType | string: None/Purchased/Gifted/Blacklisted |
+## collectgarbage(Variable)
+**Will turn a local variable to nil and clear it from the list**
+_DO NOT insert the variable's name into this, insert the variable itself_
+## SaveVariable(Name, Value)
+**Saves a variable into the current mod's Storage, this cannot save Instances**
+## LoadVariable(Name)
+**Loads a variable from the current mod's Storage**
+## SaveInstance(Name, Instance)
+**Saves an Instance into the current mod's Storage**
+## LoadInstance(Name, Parent)
+**Loads an Instance from the current mod's Storage with the given Name, if found, the Instance is parented to the given Parent**
+## RunMod(Name)
+**Runs one of your saved AHSL mods by name**
+## RunAdonisCommand(Command)
+**Runs an Adonis Command. Example: RunAdonisCommand(":fly|:btools")**
+## GetLocalPlayer()
+**Returns the Local Player, equivalent to the variable localplr**
+## SetVar(Name, Value)
+**Equivalent to using 'var .. = ..'**
+_Aliases: svar_
+## GetVar(Name)
+**Equivalent to just referencing a global variable by name**
+_Aliases: gvar_
+## Print(...)
+**Prints the given values to the console**
+_Aliases: print_
+## Warning(...)
+**Prints the given values to the console in orange text**
+_Aliases: warn, warning_
+## Error(message)
+**Halts execution of the current code with the given error message**
+_Aliases: error_
