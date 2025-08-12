@@ -63,20 +63,156 @@ _Taken from [Creator Hub - PhysicalProperties](https://create.roblox.com/docs/re
 _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine/datatypes/Rect)_  
 **Rect describes a rectangle on a 2D plane. It is constructed using two corners, either two [Vector2](https://create.roblox.com/docs/reference/engine/datatypes/Vector2) positions or four numbers**
   
-# task: table
+## task: table
   
 **This custom task library is similar to roblox's task library, but only contains spawn and wait::**
 | Name | Type | Description |
 |-|-|-|
-spawn | function | Takes in a function and 'spawns' it in a new coroutine
-wait | function | Takes a number and waits until the time equal or higher to the number has passed
-
-# math: table
+spawn | function(function) | Takes in a function and 'spawns' it in a new coroutine
+wait | function(number) | Takes a number and waits until the time equal or higher to the number has passed
+  
+## math: table
+  
 **AHSL's math library contains every function/value from Roblox's math library + 4 custom ones:**
 | Name | Type | Description |
 |-|-|-|
-add | function | Adds all the given values together
-subtract | function | Subtracts all the given values together
-multiply | function | Multiplies all the given values together
-divide | function | Divides all the given values together
+add | function(...) | Adds all the given values together
+subtract | function(...) | Subtracts all the given values together
+multiply | function(...) | Multiplies all the given values together
+divide | function(...) | Divides all the given values together
 ... | function, number | [Roblox's math library](https://create.roblox.com/docs/reference/engine/libraries/math)
+  
+## table: table
+  
+**AHSL's table library contains every function/value from Roblox's table library + 4 custom ones:**
+| Name | Type | Description |
+|-|-|-|
+new | function(...) | Creates a new table with all the given values
+set | function(t, Key, Value) | Sets a value with given Key in a table
+get | function(t, Key) | Gets a value in a table by using the given Key
+len | function(t) | Returns the length of the array, dictionaries will always return 0
+... | function| [Roblox's table library](https://create.roblox.com/docs/reference/engine/libraries/table)
+  
+## Enum: Enums
+  
+**Stores all Enums which can be used in Roblox.**
+  
+## Vector3: table
+  
+**Library used to create new Vector3 values, these are often used as parts' Position and Orientation, [more info](https://create.roblox.com/docs/reference/engine/datatypes/Vector3)**
+  
+## Vector2: table
+  
+**Library used to create new Vector2 values, [more info](https://create.roblox.com/docs/reference/engine/datatypes/Vector2)**
+  
+## Color3: table
+  
+**Library used to create new Color3 values which describe color in Roblox, [more info](https://create.roblox.com/docs/reference/engine/datatypes/Color3)**
+  
+## CFrame: table
+  
+**Library used to create new CFrame values, these are often used to store both Position and Orientation of parts, [more info](https://create.roblox.com/docs/reference/engine/datatypes/CFrame)**
+  
+## UDim2: table
+  
+**Library used to create new UDim2 values, these are often used to store Size or Position of UI elements, [more info](https://create.roblox.com/docs/reference/engine/datatypes/UDim2)**
+  
+## UDim: table
+  
+**Library used to create new UDim values, these are often used in certain utility UI elements, [more info](https://create.roblox.com/docs/reference/engine/datatypes/UDim)**
+  
+## NumberRange: table
+  
+**Library used to create new NumberRange values, these are often used in particle emitters, [more info](https://create.roblox.com/docs/reference/engine/datatypes/NumberRange)**
+  
+## NumberSequence: table
+  
+**Library used to create new NumberSequence values, these are often used in particle emitters, [more info](https://create.roblox.com/docs/reference/engine/datatypes/NumberSequence)**
+  
+## NumberSequenceKeypoint: table
+  
+**Library used to create new NumberSequenceKeypoint values, these are used to create NumberSequences, [more info](https://create.roblox.com/docs/reference/engine/datatypes/NumberSequenceKeypoint)**
+  
+## DateTime: table
+  
+**Roblox Library used for advanced time handling, [more info](https://create.roblox.com/docs/reference/engine/datatypes/DateTime)**
+  
+## os: table
+  
+**Roblox Library used for basic time handling, [more info](https://create.roblox.com/docs/reference/engine/libraries/os)**
+  
+## BrickColor: table
+  
+**Library for Roblox's old color system, these are used in Team objects and can still be used for Parts as an alternative to Color3, [more info](https://create.roblox.com/docs/reference/engine/datatypes/BrickColor)**
+  
+## ColorSequence: table
+  
+**Library used to create new ColorSequence values, these are often used in particle emitters and UIGradients, [more info](https://create.roblox.com/docs/reference/engine/datatypes/ColorSequence)**
+  
+## ColorSequenceKeypoint: table
+  
+**Library used to create new ColorSequenceKeypoint values, these are used to create ColorSequences, [more info](https://create.roblox.com/docs/reference/engine/datatypes/ColorSequenceKeypoint)**
+  
+## TweenInfo: table
+  
+**Library used to create new TweenInfo values, these are used to create Tween objects, [more info](https://create.roblox.com/docs/reference/engine/datatypes/TweenInfo)**
+  
+## Font: table
+  
+**Library used to create Font objects, these objects allow for custom fonts to be used + give room for lots of customization, [more info](https://create.roblox.com/docs/reference/engine/datatypes/Font)**
+  
+## string: table
+  
+**AHSL's string library contains every function/value from Roblox's string library + 1 custom one:**
+| Name | Type | Description |
+|-|-|-|
+form | function(...) | Forms a string by combining all the given strings together
+... | function | [Roblox's string library](https://create.roblox.com/docs/reference/engine/libraries/string)
+  
+## Instance: table
+  
+**AHSL's custom Instance library for creating Instances:**
+| Name | Type | Description |
+|-|-|-|
+new | function(ClassName, Parent, Properties?) | Creates a new Instance with given ClassName and parented to the given Parent, an optional Properties dictionary can be provided which will choose the default properties that the Instance spawns with
+  
+## AntiAbuse: table
+  
+**AHSL's library which allows you to monitor your AntiAbuse's rate limits, if a rate limit for one of the limits is reached, the code will error**
+| Name | Type | Description |
+|-|-|-|
+GetTotalLimits | function() | Returns a Dictionary with the Rate Limits for most AHSL related actions
+GetUsedLimits | function() | Returns a Dictionary representing your usage on every Rate Limit
+  
+## Datastore: table
+  
+_This library requires [API Expansion](https://www.roblox.com/game-pass/1061803669/) to work_
+**AHSL's datastore library which allows you to save/load data**
+| Name | Type | Description |
+|-|-|-|
+GetGlobalDatastore | function() | Returns the Global Datastore accessible by EVERY Admin House player, DO NOT USE THIS!
+GetDatastore | function() | Returns your own Datastore which only you can access
+  
+_Note that these datastores are custom AHSL datastores, they use '.' instead of ':' to call functions and do not have "Async", example: MyDatastore.Get("PlayerData")_
+  
+## Http: table
+  
+_This library requires [API Expansion](https://www.roblox.com/game-pass/1061803669/) to work_
+**AHSL's http library which allows you to run HTTP requests and JSON operations**
+| Name | Type | Description |
+|-|-|-|
+JSONEncode | function(table) | Encodes a table into a JSON string
+JSONDecode | function(string) | Decodes a JSON string into a table
+URLEncode | function(string) | Encodes a string into an URL safe string
+Request | function(RequestData) | Runs a HTTP request with the given [RequestData](https://create.roblox.com/docs/reference/engine/classes/HttpService#RequestAsync)
+Get | function(URL, NoCache?, Headers?) | Runs a GET request. [More info](https://create.roblox.com/docs/reference/engine/classes/HttpService#GetAsync)
+Post | function(URL, Data: string, ContentType?: Enum.HttpContentType, Compress?: boolean, Headers) | Runs a POST request. [More info](https://create.roblox.com/docs/reference/engine/classes/HttpService#PostAsync)
+  
+## Tween: table
+  
+_This library requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/) to work_
+**AHSL's tween library which allows you to tween objects**
+| Name | Type | Description |
+|-|-|-|
+Create | function(Instance, TweenInfo, Properties) | Creates a Tween Table with Play and Cancel functions
+_Example: Tween.Create(Part, TweenInfo.new(), {Position = Part2.Position}).Play()_
