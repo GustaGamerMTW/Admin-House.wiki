@@ -1,5 +1,11 @@
 AHSL is a custom scripting language inspired by LuaU which is available for use inside Admin House. This language extends the capabilities of what could previously be done.  
   
+# Information
+  
+- AHSL does not support metatables
+- AHSL does not support functions that use 'self'
+- Instances in AHSL do not support Tags or Attributes
+- AHSL does not support 'export','do','type', and 'repeat until' loops
   
 # Datatypes
 Datatypes that are exclusive to AHSL and are not present on luau:
@@ -37,6 +43,11 @@ Unbind | function(self) | Unbinds the key to the function
 Fire | function(self) | Triggers the function as if the key was pressed
   
 # Values
+  
+## LocalPlayer: Player
+  
+**References the Local Player (you) running the code**
+_Aliases: MyPlayer, MyPlr, localplr_
   
 ## Documentation: table
   
