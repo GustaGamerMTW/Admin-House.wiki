@@ -202,3 +202,17 @@ Rotates all parts with the specified Index
 
 Resizes all parts with the specified Index
   
+## :editphysicalproperties
+
+`:editproperties, :editphysical`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Density | Sets how heavy an object is per stud |
+| Friction | Sets how well the object "glues" to surfaces, low being slippery while high has grip |
+| Elasticity | Elasticity determines the bounciness of an object |
+| Friction Weight | Friction Weight is the priority of this object's friction, if 2 objects collide, the one with higher weight will have it's friction impact more |
+| Elasticity Weight | Elasticity Weight is the priority of this object's elasticity, if 2 objects collide, the one with higher weight will have it's elasticity impact more |
+
+Edits the Physical Properties of all parts with the specified Index
+  
