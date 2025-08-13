@@ -246,7 +246,8 @@ WalkToPosition | function(NPC, Position, [AgentParameters?](https://create.roblo
   
 ## PartIndexing: table
   
-_This library requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/) to work_  
+_Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/)_  
+  
 **PartIndexing library which allows you to access directly PartIndexing which Adonis uses**
 | Name | Type | Description |
 |-|-|-|
