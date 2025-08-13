@@ -81,7 +81,8 @@ LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
 
 ### 3.2. DataStore
-_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_   
+_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
+   
 You can only save tables, strings, numbers and booleans using DataStore, Instances and other datatypes are not supported.
 
 DataStore does an HTTP request and may fail, use the mod's local storage instead of DataStore unless you need to save huge amounts of data
@@ -104,6 +105,7 @@ DS = Datastore.GetGlobalDatastore
 
 ### 4.1. Requesting
 _Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
+  
 You can perform HTTP requests using AHSL:
 - POST requests using Http.Post
 - GET requests using Http.Get
@@ -128,6 +130,7 @@ local Result = Http.Request({
 
 ### 4.2. JSON
 _Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
+  
 JSON Strings are tables but stored as strings, they are easy to share and store, and are widely used in HTTP, whenever you get an HTTP result from a request, the result/body will likely be a JSON String, to convert this into a table that can easily be accessed in AHSL, you can use `Http.JSONDecode(string)`. The same can be done for encoding (table -> JSON string): `Http.JSONEncode(table)`  
   
 _Note that invalid values (other than nil, table, number, string or boolean) will be set to null, you cannot store Roblox values in JSON (such as Vector3, Color3)_
