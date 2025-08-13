@@ -107,7 +107,7 @@ _(Requires [API expansion](https://www.roblox.com/game-pass/1061803669/))_
 You can perform HTTP requests using AHSL:
 - POST requests using Http.Post
 - GET requests using Http.Get
-- ANY METHOD using Http.Request
+- ANY METHOD using Http.Request  
 _[More info](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#http-table)_
 
 ```lua
@@ -127,5 +127,5 @@ local Result = Http.Request({
 ```
 
 ### 4.2. JSON
-JSON Strings are tables but stored as strings, they are easy to share and store, and are widely used in HTTP, whenever you get an HTTP result from a request, the result/body will likely be a JSON String, to convert this into a table that can easily be accessed in AHSL, you can use ´Http.JSONDecode(string)`. The same can be done for encoding (table -> JSON string): `Http.JSONEncode(table)`
+JSON Strings are tables but stored as strings, they are easy to share and store, and are widely used in HTTP, whenever you get an HTTP result from a request, the result/body will likely be a JSON String, to convert this into a table that can easily be accessed in AHSL, you can use `Http.JSONDecode(string)`. The same can be done for encoding (table -> JSON string): `Http.JSONEncode(table)`  
 _Note that invalid values (other than nil, number, string or boolean) will be set to null, you cannot store Roblox values in JSON (such as Vector3, Color3)_
