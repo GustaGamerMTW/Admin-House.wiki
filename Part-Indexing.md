@@ -357,3 +357,15 @@ Welds all parts with the specified Index to a Player's character or body part
 
 Explodes at every part with the specified Index
   
+## :damagepart
+
+`:dpart`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Damage | Damage amount, a default character has 100 HP |
+| Cooldown | Cooldown between each damage (per-player cooldown) |
+| Duration | Duration of the Damage |
+
+Turns every part with the specified Index into a damage part which deals damage upon touch
+  
