@@ -94,3 +94,71 @@ Sets the material for all parts with the specified Index
 
 Sets the transparency for all parts with the specified Index
   
+## :setreflectance
+
+`:partreflectance, :preflectance`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Reflectance | Number |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection)
+
+Sets the reflectance for all parts with the specified Index
+  
+## :setpcolor
+
+`:pcolor, :partcolor, :colorp, :colorpart`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Color | r,g,b or Logic Color Value |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection)
+
+Sets the color for all parts with the specified Index
+  
+## :movepart
+
+`:tweenpart, :movep`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Movement Type | **Relative:** Move based on current position, **Exact:** Move to the exact coordinates in the world  |
+| Position | x,y,z or Logic Vector3 Value |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection) |
+
+Moves all parts with the specified Index
+  
+## :rotatepart
+
+`:rotatep`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Rotation Type | **Relative:** Rotate based on current rotation, **Exact:** Rotate to the exact rotation |
+| Rotation | x,y,z or Logic Vector3 Value |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection) |
+
+Rotates all parts with the specified Index
+  
+## :resizepart
+
+`:sizep`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Size Type | **Relative:** Resize based on current size, **Exact:** Resize to the exact size |
+| Size | x,y,z or Logic Vector3 Value |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection) |
+
+Resizes all parts with the specified Index
+  
