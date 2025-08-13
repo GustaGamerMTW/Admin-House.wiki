@@ -30,4 +30,4 @@ end)
   
 Make sure the Parameter Count is always equivalent to the amount of parameters you want to receive in your function
   
-_Note that received parameters will always be strings, make sure to convert them to the value you want_
+_Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
