@@ -47,7 +47,7 @@ local Part = Instance.new("Part",workspace,{
 }
 local Info = TweenInfo.new(5,Enum.EasingStyle.Linear)
 local TweenObject = Tween.Create(Part,Info,{
-  Position = math.add(Part.Position,Vector3.new(0,10,0)
+  Position = math.add(Part.Position,Vector3.new(0,10,0))
 })
 TweenObject.Play()
 ```
