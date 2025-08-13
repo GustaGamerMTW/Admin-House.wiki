@@ -34,3 +34,20 @@ Running `:randomspeed all 1 100` will give all a random speed between 1 and 100
 Make sure the Parameter Count is always equivalent to the amount of parameters you want to receive in your function
   
 _Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
+
+## 2. Making animations
+(Requires extra features expansion)
+You can make animations by using Tweening:
+
+```lua
+local Part = Instance.new("Part",workspace,{
+  Anchored = true,
+  Size = Vector3.new(3,3,3),
+  Position = localplr.Character:GetPivot().Position
+}
+local Info = TweenInfo.new(5,Enum.EasingStyle.Linear)
+local TweenObject = Tween.Create(Part,Info,{
+  Position = math.add(Part.Position,Vector3.new(0,10,0)
+})
+TweenObject.Play()
+```
