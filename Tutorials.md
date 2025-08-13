@@ -36,7 +36,7 @@ Make sure the Parameter Count is always equivalent to the amount of parameters y
 _Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
 
 ## 2. Making animations
-_(Requires [extra features expansion](https://www.roblox.com/game-pass/1062053495/))_  
+_Requires [Extra Features expansion](https://www.roblox.com/game-pass/1062053495/)_  
 You can make animations by using Tweening:
 
 ```lua
@@ -81,7 +81,7 @@ LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
 
 ### 3.2. DataStore
-_(Requires [API expansion](https://www.roblox.com/game-pass/1061803669/))_  
+_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_   
 You can only save tables, strings, numbers and booleans using DataStore, Instances and other datatypes are not supported.
 
 DataStore does an HTTP request and may fail, use the mod's local storage instead of DataStore unless you need to save huge amounts of data
@@ -103,7 +103,7 @@ DS = Datastore.GetGlobalDatastore
 ## 4. HTTP Requests
 
 ### 4.1 Requesting
-_(Requires [API expansion](https://www.roblox.com/game-pass/1061803669/))_  
+_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
 You can perform HTTP requests using AHSL:
 - POST requests using Http.Post
 - GET requests using Http.Get
