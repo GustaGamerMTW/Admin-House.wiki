@@ -6,7 +6,8 @@ Tutorials for features on Admin House
 
 You can use RegisterAdonisCommand(Command, ParameterCount, Function) to do this:
 
-```lua RegisterAdonisCommand("helloworld",0,function()
+```lua
+RegisterAdonisCommand("helloworld",0,function()
     print("Hello World!")
 end)
 ```
