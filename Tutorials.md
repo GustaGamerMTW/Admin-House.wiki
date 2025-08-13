@@ -50,4 +50,19 @@ local TweenObject = Tween.Create(Part,Info,{
   Position = math.add(Part.Position,Vector3.new(0,10,0)
 })
 TweenObject.Play()
+``
+## 3. Saving and Loading Data
+### 3.1. Mod Storage
+Using the current mod's Storage, you can save values and Instances to the mod itself, even if you share the mod on Asset Library the mod's storage stays
+  
+This is an example of how to use a mod's storage:
+```lua
+--Variables
+SaveVariable("Data", 12345)
+local Data = LoadVariable("Data") --12345
+--Instances
+RunAdonisCommand(":loadb CoolBuild")
+SaveInstance("Build1", workspace.Model)
+workspace.Model:Destroy()
+LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
