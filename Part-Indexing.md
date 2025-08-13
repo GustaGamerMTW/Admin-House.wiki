@@ -28,7 +28,7 @@ Deletes all parts with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| New Index | (Optional) New Index for the cloned part |
+| (Optional) New Index | New Index for the cloned part |
 
 Clones all parts with the specified Index and optionally gives them a new Index
 
@@ -57,7 +57,7 @@ Applies the specified Index to every part in the world that doesn't have an Inde
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Build Name | (Optional) Apply only to specific build |
+| (Optional) Build Name | Apply only to specific build |
 
 Applies the specified Index to all parts that have been loaded by any/specific build
   
@@ -80,4 +80,17 @@ Sets the anchor for all parts with the specified Index
 | Material | Part Material (!matlist or [Enum.Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
 
 Sets the material for all parts with the specified Index
+  
+## :settransparency
+
+`:parttransparency, :ptransparency`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Transparency | Number |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection)
+
+Sets the transparency for all parts with the specified Index
   
