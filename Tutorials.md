@@ -28,7 +28,9 @@ RegisterAdonisCommand("randomspeed",3,function(Players,Min,Max)
 end)
 ```
 Running `:randomspeed all 1 100` will give all a random speed between 1 and 100
-  
+
+***
+
 Make sure the Parameter Count is always equivalent to the amount of parameters you want to receive in your function
   
 _Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
