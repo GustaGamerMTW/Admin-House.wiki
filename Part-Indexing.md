@@ -10,6 +10,7 @@ Indexes have a limited range of 1-100000 and must be integers (no decimals)
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
+
 Makes a part in your current position with the specified Index
 
 ## :deletepart
@@ -18,6 +19,7 @@ Makes a part in your current position with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
+
 Deletes all parts with the specified Index
 
 ## :clonepart
@@ -27,6 +29,7 @@ Deletes all parts with the specified Index
 |-|-|
 | Index | Number from 1-100000 |
 | New Index | (Optional) New Index for the cloned part |
+
 Clones all parts with the specified Index and optionally gives them a new index
 
 ## :unindex
@@ -35,4 +38,5 @@ Clones all parts with the specified Index and optionally gives them a new index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
+
 Clears the index from all parts with the specified index
