@@ -71,6 +71,46 @@ Applies the specified Index to all parts that have been loaded by any/specific b
 
 Sets the anchor for all parts with the specified Index
   
+## :setcollision
+
+`:cancollide, :collision`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Collision? | true or false |
+
+Sets the collision for all parts with the specified Index
+  
+## :setmassless
+
+`:massless, :nogravp`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Massless? | true or false |
+
+Sets massless for all parts with the specified Index
+  
+## :hasshadow
+
+`:hasshadow, :castshadow, :shadowenabled, :pshadow`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Shadow? | true or false |
+
+Sets Shadow-Enabled for all parts with the specified Index
+  
+## :setshape
+
+`:setparttype, :shape, :parttype`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Shape | [Part Type](https://create.roblox.com/docs/reference/engine/enums/PartType) or Logic PartType Value |
+
+Sets the shape for all parts with the specified Index
+  
 ## :setmaterial
 
 `:setmat, :changemat`
