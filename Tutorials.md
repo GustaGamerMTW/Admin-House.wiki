@@ -55,6 +55,8 @@ TweenObject.Play()
 ### 3.1. Mod Storage
 Using the current mod's Storage, you can save values and Instances to the mod itself, even if you share the mod on Asset Library the mod's storage stays
   
+**You can only save tables, strings, numbers and booleans using SaveVariable**
+  
 This is an example of how to use a mod's storage:
 ```lua
 ------Variables------
