@@ -121,6 +121,16 @@ Sets the shape for all parts with the specified Index
 
 Sets the material for all parts with the specified Index
   
+## :setsurface
+
+`:partsurface`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Material | Part Material (!matlist or [Enum.Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
+
+Sets the material for all parts with the specified Index
+  
 ## :settransparency
 
 `:parttransparency, :ptransparency`
@@ -270,4 +280,80 @@ Moves of all parts with the specified Index along an axis based on the Direction
 | Surface | [Enum.SurfaceType](https://create.roblox.com/docs/reference/engine/enums/SurfaceType) or Logic SurfaceType Value |
 
 Sets multiple properties for all parts with the specified Index
+  
+## :partaudio
+
+`:paudio, :partmusic, :pmusic`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Audio | AudioId |
+| Looped? | true or false |
+| Pitch | Number |
+| Volume| Number |
+| Play On Removal? | true or false |
+| Tag | Number from 1 to 100. Works like Part Indexes but for audios inside the same part |
+| RollOff Min | Determines the minimum distance in studs that the sound will start to fade away (Similar to FogStart) |
+| RollOff Max | Determines the maximum distance, at this distance the audio will have fully faded away (Similar to FogEnd) |
+
+Places an audio in every part with the specified Index
+  
+## :unpartaudio
+
+`:unpaudio, :unpartmusic, :unpmusic`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| (Optional) Tag | Number from 1 to 100000, will remove only audios with this tag if provided |
+
+Removes an audio in every part with the specified Index
+  
+## :partlookat
+
+`:lookat`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Secondary Index/Player | Another Index or a Player (Or Logic Players Value) |
+| (Optional) Duration | Number in seconds (or infinite if not provided) |
+
+Makes all parts with the specified Index look at a: Part with Secondary Index or a Player's character
+  
+## :moveparttoplayer
+
+`:movetoplayer, :movetop`
+| Parameter | Description |
+|-|-|
+| Player | Player or Logic Players Value |
+| Index | Number from 1-100000 |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection) |
+
+Moves all parts with the specified Index to a Player's character
+  
+## :weldtocharacter
+
+`:weldtochar, :weldchar, :weldc`
+| Parameter | Description |
+|-|-|
+| Player | Player or Logic Players Value |
+| Index | Number from 1-100000 |
+| (Optional) Body Part | Body Part such as Torso (R6), LowerTorso (R15), Left Leg (R6). Make sure to check the Rig Type first! |
+
+Welds all parts with the specified Index to a Player's character or body part
+  
+## :explodeat
+
+`:explodepart, :explodep, :boomp`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Radius | Explosion radius (max distance) in studs |
+| Pressure | Number: Blast Pressure |
+| Joint Destroy Percent | Percentage of range that joints will be destroyed, 1 means joints up to the Radius can be destroyed, 0.5 means joints far away up to 50% of the Radius get destroyed, 0 means no joints get destroyed |
+| Explosion Type | [Enum.ExplosionType](https://create.roblox.com/docs/reference/engine/enums/ExplosionType) or Logic ExplosionType Value |
+| Visible | true or false: Visibility of the explosion particle/effect |
+
+Explodes at every part with the specified Index
   
