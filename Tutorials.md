@@ -79,3 +79,13 @@ workspace.Model:Destroy()
 --Load it again using AHSL's Storage instead of F3X
 LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
+
+### 3.2 DataStore
+_(API Expansion is required)_  
+You can only save tables, strings, numbers and booleans using DataStore, Instances and other datatypes are not supported.
+
+DataStore does an HTTP request and may fail, use the mod's local storage instead of DataStore unless you need to save huge amounts of data
+
+Using DataStore has 2 purposes:
+- Saving large amounts of data
+- Accessing/saving to the global DataStore to allow for code-communication between you and other Admin House players
