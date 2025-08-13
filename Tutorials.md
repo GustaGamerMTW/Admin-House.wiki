@@ -58,11 +58,16 @@ Using the current mod's Storage, you can save values and Instances to the mod it
 This is an example of how to use a mod's storage:
 ```lua
 --Variables
+
 SaveVariable("Data", 12345)
 local Data = LoadVariable("Data") --12345
+
 --Instances
+
 RunAdonisCommand(":loadb CoolBuild")
 SaveInstance("Build1", workspace.Model)
+--Destroy the build from workspace
 workspace.Model:Destroy()
+--Load it again using AHSL's Storage instead of your build storage
 LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
