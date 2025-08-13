@@ -4,7 +4,7 @@ Tutorials for features on Admin House
 
 ## 1. Making a custom command
 
-You can use RegisterAdonisCommand(Command, ParameterCount, Function) to do this:
+You can use `RegisterAdonisCommand(Command, ParameterCount, Function)` to do this:
 
 ```lua
 RegisterAdonisCommand("helloworld",0,function()
