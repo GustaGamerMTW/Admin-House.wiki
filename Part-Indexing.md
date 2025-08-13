@@ -30,7 +30,7 @@ Deletes all parts with the specified Index
 | Index | Number from 1-100000 |
 | New Index | (Optional) New Index for the cloned part |
 
-Clones all parts with the specified Index and optionally gives them a new index
+Clones all parts with the specified Index and optionally gives them a new Index
 
 ## :unindex
 
@@ -39,4 +39,45 @@ Clones all parts with the specified Index and optionally gives them a new index
 |-|-|
 | Index | Number from 1-100000 |
 
-Clears the index from all parts with the specified index
+Clears the index from all parts with the specified Index
+  
+## :indexall
+
+**Server Owner Command**
+`:applyindextoworld, :globalindex`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Applies the specified Index to every part in the world that doesn't have an Index yet
+  
+## :indexbuild
+
+`:ibuild, :applyindextobuild`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Build Name | (Optional) Apply only to specific build |
+
+Applies the specified Index to all parts that have been loaded by any/specific build
+  
+## :setanchored
+
+`:anchored, :anchor`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Anchor? | true or false |
+
+Sets the anchor for all parts with the specified Index
+  
+## :setmaterial
+
+`:setmat, :changemat`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Material | Part Material (!matlist or [Enum.Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
+
+Sets the material for all parts with the specified Index
+  
