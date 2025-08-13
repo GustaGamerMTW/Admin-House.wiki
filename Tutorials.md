@@ -36,7 +36,8 @@ Make sure the Parameter Count is always equivalent to the amount of parameters y
 _Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
 
 ## 2. Making animations
-_Requires [Extra Features expansion](https://www.roblox.com/game-pass/1062053495/)_  
+_Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/)_  
+  
 You can make animations by using Tweening:
 
 ```lua
@@ -81,7 +82,7 @@ LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
 
 ### 3.2. DataStore
-_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
+_Requires [API Expansion](https://www.roblox.com/game-pass/1061803669/)_  
    
 You can only save tables, strings, numbers and booleans using DataStore, Instances and other datatypes are not supported.
 
@@ -104,7 +105,7 @@ DS = Datastore.GetGlobalDatastore
 ## 4. HTTP Requests
 
 ### 4.1. Requesting
-_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
+_Requires [API Expansion](https://www.roblox.com/game-pass/1061803669/)_  
   
 You can perform HTTP requests using AHSL:
 - POST requests using Http.Post
@@ -129,7 +130,7 @@ local Result = Http.Request({
 ```
 
 ### 4.2. JSON
-_Requires [API expansion](https://www.roblox.com/game-pass/1061803669/)_  
+_Requires [API Expansion](https://www.roblox.com/game-pass/1061803669/)_  
   
 JSON Strings are tables but stored as strings, they are easy to share and store, and are widely used in HTTP, whenever you get an HTTP result from a request, the result/body will likely be a JSON String, to convert this into a table that can easily be accessed in AHSL, you can use `Http.JSONDecode(string)`. The same can be done for encoding (table -> JSON string): `Http.JSONEncode(table)`  
   
