@@ -4,7 +4,7 @@ Tutorials for features on Admin House
 
 ## 1. Making a custom command
 
-You can use `RegisterAdonisCommand(Command, ParameterCount, Function)` to do this:
+You can use [`RegisterAdonisCommand(Command, ParameterCount, Function)`](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#registeradoniscommandcommand-parametercount-function) to do this:
 
 ```lua
 RegisterAdonisCommand("helloworld",0,function()
@@ -36,7 +36,7 @@ Make sure the Parameter Count is always equivalent to the amount of parameters y
 _Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
 
 ## 2. Making animations
-_(Requires extra features expansion)_  
+_(Requires [extra features expansion](https://www.roblox.com/game-pass/1062053495/))_  
 You can make animations by using Tweening:
 
 ```lua
@@ -80,8 +80,8 @@ workspace.Model:Destroy()
 LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
 
-### 3.2 DataStore
-_(API Expansion is required)_  
+### 3.2. DataStore
+_(Requires [API expansion](https://www.roblox.com/game-pass/1061803669/))_  
 You can only save tables, strings, numbers and booleans using DataStore, Instances and other datatypes are not supported.
 
 DataStore does an HTTP request and may fail, use the mod's local storage instead of DataStore unless you need to save huge amounts of data
@@ -89,3 +89,39 @@ DataStore does an HTTP request and may fail, use the mod's local storage instead
 Using DataStore has 2 purposes:
 - Saving large amounts of data
 - Accessing/saving to the global DataStore to allow for code-communication between you and other Admin House players
+
+```lua
+local DS = Datastore.GetDatastore()
+--Set the data...
+DS.Set("MyData",{Key = true})
+--Get the data...
+local Data = DS.Get("MyData") --{Key = true}
+--For global datastores...
+DS = Datastore.GetGlobalDatastore
+```
+
+## 4. HTTP Requests
+
+### 4.1 Requesting
+_(Requires [API expansion](https://www.roblox.com/game-pass/1061803669/))_  
+You can perform HTTP requests using AHSL:
+- POST requests using Http.Post
+- GET requests using Http.Get
+- ANY METHOD using Http.Request
+_[More info](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#http-table)_
+
+```lua
+--Get
+local GetURL = "https://games.roproxy.com/v1/games?universeIds=123497871"
+local GetResult = Http.Get(GetURL)
+--Post
+local PostURL = "https://httpbin.org/post"
+local PostResult = Http.Post(PostURL,"hello")
+--Others...
+local URL = "https://httpbin.org/anything"
+local Result = Http.Request({
+    Method = "ANY", --GET, POST, PATCH, DELETE, PUT, etc
+    Url = URL,
+    Headers = {}
+})
+```
