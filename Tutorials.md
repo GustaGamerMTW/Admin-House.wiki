@@ -57,17 +57,23 @@ Using the current mod's Storage, you can save values and Instances to the mod it
   
 This is an example of how to use a mod's storage:
 ```lua
---Variables
+------Variables------
 
 SaveVariable("Data", 12345)
 local Data = LoadVariable("Data") --12345
 
---Instances
+------Instances------
 
+--Load a build from F3X
 RunAdonisCommand(":loadb CoolBuild")
+
+--Save it to the mod
 SaveInstance("Build1", workspace.Model)
+
 --Destroy the build from workspace
 workspace.Model:Destroy()
---Load it again using AHSL's Storage instead of your build storage
+
+--Now let's test loading it:
+--Load it again using AHSL's Storage instead of F3X
 LoadInstance("Build1",workspace) --Loads Build1 into workspace
 ```
