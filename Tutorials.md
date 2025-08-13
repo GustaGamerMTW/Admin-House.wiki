@@ -36,7 +36,7 @@ Make sure the Parameter Count is always equivalent to the amount of parameters y
 _Note that received parameters will always be strings, make sure to convert them to the value you want using tonumber, GetPlayersFromAdonis, etc..._
 
 ## 2. Making animations
-(Requires extra features expansion)
+_(Requires extra features expansion)_  
 You can make animations by using Tweening:
 
 ```lua
