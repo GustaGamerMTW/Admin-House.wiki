@@ -369,3 +369,75 @@ Explodes at every part with the specified Index
 
 Turns every part with the specified Index into a damage part which deals damage upon touch
   
+## :pointlight
+
+`:lightpart`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Range | Number up to 60 |
+| Brightness | Number |
+| Shadow? | true or false: Determines if light can get blocked by objects or it goes through walls |
+| Color | r,g,b or Logic Color Value |
+
+Creates a Point Light (Spreads in all directions) in all parts with the specified Index
+  
+## :spotlight
+
+`:anglelight`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value
+| Angle | Number: The amount of degrees that the spot light will cover |
+| Range | Number up to 60 |
+| Brightness | Number |
+| Shadow? | true or false: Determines if light can get blocked by objects or it goes through walls |
+| Color | r,g,b or Logic Color Value |
+
+Creates a Spot Light (Light reaches only a specific spot) in all parts with the specified Index
+  
+## :surfacelight
+
+`:sidelight, :facelight`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value
+| Angle | Number: The amount of degrees that the surface light will cover |
+| Range | Number up to 60 |
+| Brightness | Number |
+| Shadow? | true or false: Determines if light can get blocked by objects or it goes through walls |
+| Color | r,g,b or Logic Color Value |
+
+Creates a Surface Light (Light spreads from the chosen surface) in all parts with the specified Index
+  
+## :disablelights
+
+`:lightsoff, :loff`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| (Optional) Light Type | Only disables lights of the specified light type: Point/Surface/Spot |
+
+Disables lights in all parts with the specified Index
+  
+## :enablelights
+
+`:lightson, :elights, :lon`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| (Optional) Light Type | Only enables lights of the specified light type: Point/Surface/Spot |
+
+Enables lights in all parts with the specified Index
+  
+## :clearlights
+
+`:clearlight, :dellights, :dellight, :deletelights, :deletelight`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Deletes all lights in all parts with the specified Index
+  
