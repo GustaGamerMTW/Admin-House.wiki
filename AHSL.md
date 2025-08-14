@@ -16,6 +16,7 @@ Datatypes that are exclusive to AHSL and are not present on luau:
 Player:GetMouse(): Mouse  
   
 **Details**
+<!-- STARTOFTABLEREQUIRED -->
 | Name          | Type           | Description                                                      |
 |---------------|----------------|------------------------------------------------------------------|
 | type          | string         | The type of the datatype, always "Mouse"                         |
@@ -31,18 +32,21 @@ Player:GetMouse(): Mouse
 | ViewSizeY     | number         | The height of the screen view in pixels                          |
 | X             | number         | The X position of the mouse on the screen                        |
 | Y             | number         | The Y position of the mouse on the screen                        |
+<!-- ENDOFTABLEREQUIRED -->
 ***
 ## KeyBinding
 BindingService.BindPress(...): KeyBinding  
 BindingService.BindLongPress(...): KeyBinding  
   
 **Details**
+<!-- STARTOFTABLEREQUIRED -->
 | Name   | Type           | Description                                     |
 |--------|----------------|-------------------------------------------------|
 | type   | string         | The type of the datatype, always "KeyBinding"   |
 | Active | boolean        | Determines if the function is still binded      |
 | Unbind | function(self) | Unbinds the key to the function                 |
 | Fire   | function(self) | Triggers the function as if the key was pressed |
+<!-- ENDOFTABLEREQUIRED -->
   
 # Values
   
@@ -79,14 +83,17 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 ## task: table
   
 **This custom task library is similar to roblox's task library, but only contains spawn and wait::**
+<!-- STARTOFTABLEREQUIRED -->
 | Name  | Type               | Description                                                                      |
 |-------|--------------------|----------------------------------------------------------------------------------|
 | spawn | function(function) | Takes in a function and 'spawns' it in a new coroutine                           |
 | wait  | function(number)   | Takes a number and waits until the time equal or higher to the number has passed |
+<!-- ENDOFTABLEREQUIRED -->
   
 ## math: table
   
 **AHSL's math library contains every function/value from Roblox's math library + 4 custom ones:**
+<!-- STARTOFTABLEREQUIRED -->
 | Name     | Type             | Description                              |
 |----------|------------------|------------------------------------------|
 | add      | function(...)    | Adds all the given values together       |
@@ -94,10 +101,12 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 | multiply | function(...)    | Multiplies all the given values together |
 | divide   | function(...)    | Divides all the given values together    |
 | ...      | function, number | [Roblox's math library](https://create.roblox.com/docs/reference/engine/libraries/math)                    |
+<!-- ENDOFTABLEREQUIRED -->
   
 ## table: table
   
 **AHSL's table library contains every function/value from Roblox's table library + 4 custom ones:**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type                    | Description                                                        |
 |------|-------------------------|--------------------------------------------------------------------|
 | new  | function(...)           | Creates a new table with all the given values                      |
@@ -105,6 +114,7 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 | get  | function(t, Key)        | Gets a value in a table by using the given Key                     |
 | len  | function(t)             | Returns the length of the array, dictionaries will always return 0 |
 | ...  | function                | [Roblox's table library](https://create.roblox.com/docs/reference/engine/libraries/table)                                             |
+<!-- ENDOFTABLEREQUIRED -->
   
 ## Enum: Enums
   
@@ -177,35 +187,43 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 ## string: table
   
 **AHSL's string library contains every function/value from Roblox's string library + 1 custom one:**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 form | function(...) | Forms a string by combining all the given strings together
 ... | function | [Roblox's string library](https://create.roblox.com/docs/reference/engine/libraries/string)
+<!-- ENDOFTABLEREQUIRED -->
   
 ## Instance: table
   
 **AHSL's custom Instance library for creating Instances:**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 new | function(ClassName, Parent, Properties?) | Creates a new Instance with given ClassName and parented to the given Parent, an optional Properties dictionary can be provided which will choose the default properties that the Instance spawns with
+<!-- ENDOFTABLEREQUIRED -->
   
 ## AntiAbuse: table
   
 **AHSL's library which allows you to monitor your AntiAbuse's rate limits, if a rate limit for one of the limits is reached, the code will error**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 GetTotalLimits | function() | Returns a Dictionary with the Rate Limits for most AHSL related actions
 GetUsedLimits | function() | Returns a Dictionary representing your usage on every Rate Limit
+<!-- ENDOFTABLEREQUIRED -->
   
 ## Datastore: table
   
 _Requires [API Expansion](https://www.roblox.com/game-pass/1061803669/)_  
   
 **AHSL's datastore library which allows you to save/load data**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 GetGlobalDatastore | function() | Returns the Global Datastore accessible by EVERY Admin House player, DO NOT USE THIS!
 GetDatastore | function() | Returns your own Datastore which only you can access
+<!-- ENDOFTABLEREQUIRED -->
   
 _Note that these datastores are custom AHSL datastores, they use '.' instead of ':' to call functions and do not have "Async", example: MyDatastore.Get("PlayerData")_
   
@@ -214,6 +232,7 @@ _Note that these datastores are custom AHSL datastores, they use '.' instead of 
 _Requires [API Expansion](https://www.roblox.com/game-pass/1061803669/)_  
   
 **AHSL's http library which allows you to run HTTP requests and JSON operations**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 JSONEncode | function(table) | Encodes a table into a JSON string
@@ -222,15 +241,18 @@ URLEncode | function(string) | Encodes a string into an URL safe string
 Request | function(RequestData) | Runs a HTTP request with the given [RequestData](https://create.roblox.com/docs/reference/engine/classes/HttpService#RequestAsync)
 Get | function(URL, NoCache?, Headers?) | Runs a GET request. [More info](https://create.roblox.com/docs/reference/engine/classes/HttpService#GetAsync)
 Post | function(URL, Data: string, ContentType?: Enum.HttpContentType, Compress?: boolean, Headers) | Runs a POST request. [More info](https://create.roblox.com/docs/reference/engine/classes/HttpService#PostAsync)
+<!-- ENDOFTABLEREQUIRED -->
   
 ## Tween: table
   
 _Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/)_  
   
 **AHSL's tween library which allows you to tween objects**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 Create | function(Instance, TweenInfo, Properties) | Creates a Tween Table with Play and Cancel functions
+<!-- ENDOFTABLEREQUIRED -->
 
 _Example: Tween.Create(Part, TweenInfo.new(), {Position = Part2.Position}).Play()_
   
@@ -239,30 +261,36 @@ _Example: Tween.Create(Part, TweenInfo.new(), {Position = Part2.Position}).Play(
 _Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/)_  
   
 **AHSL's NPC library which allows you to create NPCs with pathfinding**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 Create | function(RigType: string, Position, NPCName) | Creates an NPC
 WalkToPosition | function(NPC, Position, [AgentParameters?](https://create.roblox.com/docs/reference/engine/classes/PathfindingService#CreatePath), KeepTrying?) | Attempts to make the NPC walk to the desired Position, with optional AgentParameters and optional KeepTrying boolean
+<!-- ENDOFTABLEREQUIRED -->
   
 ## PartIndexing: table
   
 _Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495/)_  
   
 **PartIndexing library which allows you to access directly PartIndexing which Adonis uses**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 IndexPart | function(Part, Number) | Gives the Part an index
 GetIndexInPart | function(Part) | Returns the index of the given part or 0 if none
 GetPartsWithIndex | function(Number) | Returns a table with every part that has the given index
+<!-- ENDOFTABLEREQUIRED -->
   
 
 ## BindingService: table
   
 **AHSL's custom BindingService which allows you to bind hotkeys to certain functions**
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Type | Description |
 |-|-|-|
 BindPress | function(Enum.KeyCode, Function): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed
 BindLongPress | function(Enum.KeyCode, Function, Duration?): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed for a minimum amount of time
+<!-- ENDOFTABLEREQUIRED -->
   
 # Functions
   
@@ -277,6 +305,7 @@ _Tuples are barely supported in AHSL so avoid using them_
 **Gets the current 'tick' time, this WILL return inaccurate results, use workspace:GetServerTimeNow() or os.time()**
 ## GetRanks(Player)
 **Gets information about a Player in a dictionary:**  
+<!-- STARTOFTABLEREQUIRED -->
 | Name | Value |
 |-|-|
 | AdminLevel | int: 0 to 10 |
@@ -285,6 +314,7 @@ _Tuples are barely supported in AHSL so avoid using them_
 | Trusted | boolean |
 | Perm | boolean: Permanent Admin Status |
 | PermType | string: None/Purchased/Gifted/Blacklisted |
+<!-- ENDOFTABLEREQUIRED -->
 ## collectgarbage(Variable)
 **Will turn a local variable to nil and clear it from the list**
 _DO NOT insert the variable's name into this, insert the variable itself_
@@ -362,5 +392,3 @@ _Aliases: wait_
 **'Spawns' a function in a new coroutine so that the current code and the function can run at the same time. Equivalent to task.spawn**
 ## RegisterAdonisCommand(Command, ParameterCount, function)
 **Creates a custom Adonis command which triggers the function whenever it is used**
-
-<!-- test -->
