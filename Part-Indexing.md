@@ -569,8 +569,17 @@ Makes a meshpart with the specified Index
 | Time Scale | Number |
 | Spread Angle | x,y or Logic Vector2 Value: The range of degrees in each axis that the particles will randomly spread |
 | Rotation Speed | Min,Max or Logic NumberRange Value |
-| Drag | The rate that particles will lose their speed |
+| Drag | Number: The rate that particles will lose their speed |
 | ZOffset | Number: [ZOffset](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#ZOffset) |
 
 Adds a Particle Emitter to all parts with the specified Index
+  
+## :cleareffects
+
+`:deleteeffect, :deleteparticle, :deleteparticleemitter, :deleffect`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Deletes all Particle Emitters from all parts with the specified Index
   
