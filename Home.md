@@ -1,4 +1,4 @@
 Welcome to the Admin House data wiki!
 This wiki provides useful info on how advanced things work.
 
-- [AHSL](/AHSL)
+- [AHSL](/GustaGamerMTW/Admin-House/wiki)
