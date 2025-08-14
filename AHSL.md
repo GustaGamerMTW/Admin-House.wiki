@@ -87,7 +87,7 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 ## math: table
   
 **AHSL's math library contains every function/value from Roblox's math library + 4 custom ones:**
-| Name     | Type | Description |
+| Name     | Type             | Description                              |
 |----------|------------------|------------------------------------------|
 | add      | function(...)    | Adds all the given values together       |
 | subtract | function(...)    | Subtracts all the given values together  |
@@ -98,13 +98,13 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 ## table: table
   
 **AHSL's table library contains every function/value from Roblox's table library + 4 custom ones:**
-| Name | Type | Description |
-|-|-|-|
-| new | function(...) | Creates a new table with all the given values
-| set | function(t, Key, Value) | Sets a value with given Key in a table
-| get | function(t, Key) | Gets a value in a table by using the given Key
-| len | function(t) | Returns the length of the array, dictionaries will always return 0
-| ... | function| [Roblox's table library](https://create.roblox.com/docs/reference/engine/libraries/table)
+| Name | Type                    | Description                                                        |
+|------|-------------------------|--------------------------------------------------------------------|
+| new  | function(...)           | Creates a new table with all the given values                      |
+| set  | function(t, Key, Value) | Sets a value with given Key in a table                             |
+| get  | function(t, Key)        | Gets a value in a table by using the given Key                     |
+| len  | function(t)             | Returns the length of the array, dictionaries will always return 0 |
+| ...  | function                | [Roblox's table library](https://create.roblox.com/docs/reference/engine/libraries/table)                                             |
   
 ## Enum: Enums
   
