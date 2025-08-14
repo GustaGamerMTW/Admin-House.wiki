@@ -534,11 +534,25 @@ Deletes meshes from all parts with the specified Index
   
 ## :makemeshpart
 
-`:deletemesh`
+`:meshpart`
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Index | Number from 1-100000 |
+| Mesh | MeshId |
+| Texture | ImageId |
 
-Deletes meshes from all parts with the specified Index
+Makes a meshpart with the specified Index
+  
+## :effectpart
+
+`:particlepart, :particleemitter, :pparticle`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Mesh | MeshId |
+| Texture | ImageId |
+| Mesh | MeshId |
+| Texture | ImageId |
+
+Makes a meshpart with the specified Index
   
