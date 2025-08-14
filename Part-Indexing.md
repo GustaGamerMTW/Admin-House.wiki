@@ -108,7 +108,7 @@ Sets Shadow-Enabled for all parts with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Shape | [Part Type](https://create.roblox.com/docs/reference/engine/enums/PartType) or Logic PartType Value |
+| Shape | [PartType](https://create.roblox.com/docs/reference/engine/enums/PartType) or Logic PartType Value |
 
 Sets the shape for all parts with the specified Index
   
@@ -118,7 +118,7 @@ Sets the shape for all parts with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Material | Part Material (!matlist or [Enum.Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
+| Material | Part Material (!matlist or [Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
 
 Sets the material for all parts with the specified Index
   
@@ -128,7 +128,7 @@ Sets the material for all parts with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Material | Part Material (!matlist or [Enum.Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
+| Material | Part Material (!matlist or [Material](https://create.roblox.com/docs/reference/engine/enums/Material))|
 
 Sets the material for all parts with the specified Index
   
@@ -253,7 +253,7 @@ Changes the angular (rotation) velocity of all parts with the specified Index.
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Direction | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
+| Direction | [NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
 | Distance | Number in Studs |
 | (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
 | (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
@@ -270,15 +270,15 @@ Moves of all parts with the specified Index along an axis based on the Direction
 | Collision? | true or false |
 | Anchored? | true or false |
 | Massless? | true or false |
-| Material | Part Material: !matlist, [Enum.Material](https://create.roblox.com/docs/reference/engine/enums/Material) |
-| Shape | [Enum.PartType](https://create.roblox.com/docs/reference/engine/enums/PartType) or Logic PartType Value |
+| Material | Part Material: !matlist, [Material](https://create.roblox.com/docs/reference/engine/enums/Material) |
+| Shape | [PartType](https://create.roblox.com/docs/reference/engine/enums/PartType) or Logic PartType Value |
 | Transparency | Number |
 | Reflectance | Number |
 | Color | r,g,b or Logic Color Value |
 | Position | x,y,z or Logic Vector3 Value |
 | Size | x,y,z or Logic Vector3 Value |
 | Rotation | x,y,z or Logic Vector3 Value |
-| Surface | [Enum.SurfaceType](https://create.roblox.com/docs/reference/engine/enums/SurfaceType) or Logic SurfaceType Value |
+| Surface | [SurfaceType](https://create.roblox.com/docs/reference/engine/enums/SurfaceType) or Logic SurfaceType Value |
 
 Sets multiple properties for all parts with the specified Index
   
@@ -353,7 +353,7 @@ Welds all parts with the specified Index to a Player's character or body part
 | Radius | Explosion radius (max distance) in studs |
 | Pressure | Number: Blast Pressure |
 | Joint Destroy Percent | Percentage of range that joints will be destroyed, 1 means joints up to the Radius can be destroyed, 0.5 means joints far away up to 50% of the Radius get destroyed, 0 means no joints get destroyed |
-| Explosion Type | [Enum.ExplosionType](https://create.roblox.com/docs/reference/engine/enums/ExplosionType) or Logic ExplosionType Value |
+| Explosion Type | [ExplosionType](https://create.roblox.com/docs/reference/engine/enums/ExplosionType) or Logic ExplosionType Value |
 | Visible | true or false: Visibility of the explosion particle/effect |
 
 Explodes at every part with the specified Index
@@ -402,7 +402,7 @@ Creates a Point Light (Spreads in all directions) in all parts with the specifie
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value
+| Side | [NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value
 | Angle | Number: The amount of degrees that the spot light will cover |
 | Range | Number up to 60 |
 | Brightness | Number |
@@ -417,7 +417,7 @@ Creates a Spot Light (Light reaches only a specific spot) in all parts with the 
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value
+| Side | [NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value
 | Angle | Number: The amount of degrees that the surface light will cover |
 | Range | Number up to 60 |
 | Brightness | Number |
@@ -461,7 +461,7 @@ Deletes all lights in all parts with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
+| Side | [NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
 | Image | ImageId |
 | Transparency | Number |
 | Layer | Number |
@@ -485,7 +485,7 @@ Clears all decals from all parts with the specified Index
 |-|-|
 | Index | Number from 1-100000 |
 | Image | ImageId |
-| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
+| Side | [NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
 | Transparency | Number |
 | Color | r,g,b or Logic Color Value |
 | Layer | Number |
@@ -511,6 +511,11 @@ Clears all textures from all parts with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
+| MeshType | [MeshType](https://create.roblox.com/docs/reference/engine/enums/MeshType) or Logic MeshType Value |
+| Index | Number |
+| Index | Number |
+| Index | Number |
+| Index | Number |
 | Index | Number |
 | Index | Number |
 
