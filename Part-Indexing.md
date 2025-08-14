@@ -371,7 +371,7 @@ Turns every part with the specified Index into a damage part which deals damage 
   
 ## :applyvelocity
 
-`:dpart`
+`:partvelocity, :pvelocity, :makebodyvelocity, :applyv, :bv, :bodyvelocity`
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
