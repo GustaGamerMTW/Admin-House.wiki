@@ -549,10 +549,28 @@ Makes a meshpart with the specified Index
 | Parameter | Description |
 |-|-|
 | Index | Number from 1-100000 |
-| Mesh | MeshId |
-| Texture | ImageId |
-| Mesh | MeshId |
-| Texture | ImageId |
+| Image | MeshId |
+| Enabled? | true or false|
+| Size | Number |
+| Speed | Min,Max or Logic NumberRange Value |
+| Lifetime | Min,Max or Logic NumberRange Value |
+| Rate | Number |
+| Color | r,g,b or Logic Color Value |
+| Transparency | Number |
+| Orientation | [ParticleOrientation](https://create.roblox.com/docs/reference/engine/enums/ParticleOrientation) or Logic ParticleOrientation Value|
+| Emission Direction | [NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value|
+| Rotation | Min,Max or Logic NumberRange Value |
+| Locked To Part | true or false: Spawned particles move with the part (true) or get left behind (false) |
+| Light Influence | Number: From 0-1 how much does light impact the particles (e.g.: influence 1 in a dark room causes particles to be dark too) |
+| Light Emission | Number: How much light gets emitted from particles|
+| Shape | [ParticleEmitterShape](https://create.roblox.com/docs/reference/engine/enums/ParticleEmitterShape) or Logic ParticleEmitterShape Value |
+| Acceleration | x,y,z or Logic Vector3 Value |
+| Squash | Number: How much the image gets squashed |
+| Time Scale | Number |
+| Spread Angle | x,y or Logic Vector2 Value: The range of degrees in each axis that the particles will randomly spread |
+| Rotation Speed | Min,Max or Logic NumberRange Value |
+| Drag | The rate that particles will lose their speed |
+| ZOffset | Number: [ZOffset](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#ZOffset) |
 
-Makes a meshpart with the specified Index
+Adds a Particle Emitter to all parts with the specified Index
   
