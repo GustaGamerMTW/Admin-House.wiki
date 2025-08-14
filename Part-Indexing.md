@@ -583,3 +583,40 @@ Adds a Particle Emitter to all parts with the specified Index
 
 Deletes all Particle Emitters from all parts with the specified Index
   
+## :terrainpart
+
+`:fillterrainaspart, :fillpart`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Material | [Material](https://create.roblox.com/docs/reference/engine/enums/Material) or Logic Material Value |
+
+Transforms all parts with the specified Index into terrain
+  
+## :makegroup
+
+`:groupparts, :makemodel, :group, :model`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Groups all parts with the specified Index into a single Model
+  
+## :ungroup
+
+`:unmodel`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Ungroups all parts with the specified Index
+  
+## :ungroup
+
+`:unmodel`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Ungroups all parts with the specified Index
+  
