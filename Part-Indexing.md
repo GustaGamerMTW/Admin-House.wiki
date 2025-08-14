@@ -455,3 +455,53 @@ Enables lights in all parts with the specified Index
 
 Deletes all lights in all parts with the specified Index
   
+## :setdecal
+
+`:partdecal, :adddecal`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
+| Image | ImageId |
+| Transparency | Number |
+| Layer | Number |
+| Color | r,g,b or Logic Color Value |
+
+Set a decal in all parts with the specified Index
+  
+## :cleardecals
+
+`:cleardecal, :deldecals, :deldecal, :deletedecals, :deletedecal`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Clears all decals from all parts with the specified Index
+  
+## :settexture
+
+`:addtexture, :texturep, :settxt`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Image | ImageId |
+| Side | [Enum.NormalId](https://create.roblox.com/docs/reference/engine/enums/NormalId) or Logic NormalId Value |
+| Transparency | Number |
+| Color | r,g,b or Logic Color Value |
+| Layer | Number |
+| StudsPerTileV | Number |
+| StudsPerTileU | Number |
+| OffsetStudsV | Number |
+| OffsetStudsU | Number |
+
+Set a decal in all parts with the specified Index
+  
+## :cleartextures
+
+`:cleartexture, :deltextures, :deltexture, :deletetextures, :deletetexture`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Clears all textures from all parts with the specified Index
+  
