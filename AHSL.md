@@ -188,29 +188,30 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
   
 **AHSL's string library contains every function/value from Roblox's string library + 1 custom one:**
 <!-- STARTOFTABLEREQUIRED -->
-| Name | Type | Description |
-|-|-|-|
-form | function(...) | Forms a string by combining all the given strings together
-... | function | [Roblox's string library](https://create.roblox.com/docs/reference/engine/libraries/string)
+| Name | Type          | Description                                                |
+|------|---------------|------------------------------------------------------------|
+| form | function(...) | Forms a string by combining all the given strings together |
+| ...  | function      | [Roblox's string library](https://create.roblox.com/docs/reference/engine/libraries/string)                                    |
 <!-- ENDOFTABLEREQUIRED -->
   
 ## Instance: table
   
 **AHSL's custom Instance library for creating Instances:**
 <!-- STARTOFTABLEREQUIRED -->
-| Name | Type | Description |
-|-|-|-|
-new | function(ClassName, Parent, Properties?) | Creates a new Instance with given ClassName and parented to the given Parent, an optional Properties dictionary can be provided which will choose the default properties that the Instance spawns with
+| Name | Type                                     | Description |
+|------|------------------------------------------|-------------|
+| new  | function(ClassName, Parent, Properties?) |             |
 <!-- ENDOFTABLEREQUIRED -->
+Creates a new Instance with given ClassName and parented to the given Parent, an optional Properties dictionary can be provided which will choose the default properties that the Instance spawns with  
   
 ## AntiAbuse: table
   
 **AHSL's library which allows you to monitor your AntiAbuse's rate limits, if a rate limit for one of the limits is reached, the code will error**
 <!-- STARTOFTABLEREQUIRED -->
-| Name | Type | Description |
-|-|-|-|
-GetTotalLimits | function() | Returns a Dictionary with the Rate Limits for most AHSL related actions
-GetUsedLimits | function() | Returns a Dictionary representing your usage on every Rate Limit
+| Name           | Type       | Description                                                             |
+|----------------|------------|-------------------------------------------------------------------------|
+| GetTotalLimits | function() | Returns a Dictionary with the Rate Limits for most AHSL related actions |
+| GetUsedLimits  | function() | Returns a Dictionary representing your usage on every Rate Limit        |
 <!-- ENDOFTABLEREQUIRED -->
   
 ## Datastore: table
@@ -219,10 +220,10 @@ _Requires [API Expansion](https://www.roblox.com/game-pass/1061803669/)_
   
 **AHSL's datastore library which allows you to save/load data**
 <!-- STARTOFTABLEREQUIRED -->
-| Name | Type | Description |
-|-|-|-|
-GetGlobalDatastore | function() | Returns the Global Datastore accessible by EVERY Admin House player, DO NOT USE THIS!
-GetDatastore | function() | Returns your own Datastore which only you can access
+| Name               | Type       | Description                                                                           |
+|--------------------|------------|---------------------------------------------------------------------------------------|
+| GetGlobalDatastore | function() | Returns the Global Datastore accessible by EVERY Admin House player, DO NOT USE THIS! |
+| GetDatastore       | function() | Returns your own Datastore which only you can access                                  |
 <!-- ENDOFTABLEREQUIRED -->
   
 _Note that these datastores are custom AHSL datastores, they use '.' instead of ':' to call functions and do not have "Async", example: MyDatastore.Get("PlayerData")_
