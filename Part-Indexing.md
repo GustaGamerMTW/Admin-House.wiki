@@ -44,6 +44,7 @@ Clears the index from all parts with the specified Index
 ## :indexall
 
 **⚠ Private Server Owner Permission required**  
+  
 `:applyindextoworld, :globalindex`
 | Parameter | Description |
 |-|-|
