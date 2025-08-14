@@ -512,12 +512,33 @@ Clears all textures from all parts with the specified Index
 |-|-|
 | Index | Number from 1-100000 |
 | MeshType | [MeshType](https://create.roblox.com/docs/reference/engine/enums/MeshType) or Logic MeshType Value |
-| Index | Number |
-| Index | Number |
-| Index | Number |
-| Index | Number |
-| Index | Number |
-| Index | Number |
+| ScaleX | Number |
+| ScaleY | Number |
+| ScaleZ | Number |
+| OffsetX | Number |
+| OffsetY | Number |
+| OffsetZ | Number |
+| Texture | ImageId |
+| Mesh | MeshId |
 
-Clears all textures from all parts with the specified Index
+Adds a mesh to all parts with the specified Index
+  
+## :delmesh
+
+`:deletemesh`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Deletes meshes from all parts with the specified Index
+  
+## :makemeshpart
+
+`:deletemesh`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Index | Number from 1-100000 |
+
+Deletes meshes from all parts with the specified Index
   
