@@ -574,6 +574,34 @@ Makes a meshpart with the specified Index
 
 Adds a Particle Emitter to all parts with the specified Index
   
+## :enableparticles
+
+`:enablepartic, :enablepartics, :particleson`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Enables all Particle Emitters from all parts with the specified Index
+  
+## :disableparticles
+
+`:disablepartic, :disablepartics, :particlesoff`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Disables all Particle Emitters from all parts with the specified Index
+  
+## :emit
+
+`:emitparticles`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Amount | Number: Amount of particles to emit at once |
+
+Emits an amount of particles at once (even if the emitter is disabled) at every Particle Emitter from all parts with the specified Index
+  
 ## :cleareffects
 
 `:deleteeffect, :deleteparticle, :deleteparticleemitter, :deleffect`
@@ -592,6 +620,30 @@ Deletes all Particle Emitters from all parts with the specified Index
 | Material | [Material](https://create.roblox.com/docs/reference/engine/enums/Material) or Logic Material Value |
 
 Transforms all parts with the specified Index into terrain
+  
+## :floatingimage
+
+`:billboardgui, :fimage`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Image | ImageId |
+| Size | ScaleX,OffsetX,ScaleY,OffsetY or Logic UDim2 Value |
+| Max Distance | Maximum Distance the image can be viewed from |
+| Light Influence | Number: How much light impacts the image (e.g.: influence 1 in a dark room means the image turns dark) |
+| Studs Offset | x,y,z or Logic Vector3 Value |
+| Studs Offset World Space | x,y,z or Logic Vector3 Value |
+
+Makes a floating image at every part with the specified Index
+  
+## :unfloatingimage
+
+`:unbillboardgui, :clearfloatingimages, :delfloatingimage, :unfimage`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Delete all floating images from every part with the specified Index
   
 ## :makegroup
 
