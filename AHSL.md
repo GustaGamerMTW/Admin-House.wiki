@@ -362,3 +362,5 @@ _Aliases: wait_
 **'Spawns' a function in a new coroutine so that the current code and the function can run at the same time. Equivalent to task.spawn**
 ## RegisterAdonisCommand(Command, ParameterCount, function)
 **Creates a custom Adonis command which triggers the function whenever it is used**
+
+<!-- test -->
