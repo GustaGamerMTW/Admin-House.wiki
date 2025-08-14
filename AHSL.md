@@ -16,33 +16,33 @@ Datatypes that are exclusive to AHSL and are not present on luau:
 Player:GetMouse(): Mouse  
   
 **Details**
-| Name | Type | Description |
-|-|-|-|
-type | string | The type of the datatype, always "Mouse"
-Active | boolean | Determines if the Mouse can still be used
-Destroy | function(self) | Sets the Mouse's Active status to false
-Hit | CFrame | The 3D world position where the mouse is pointing
-Icon | string | The mouse cursor icon
-Origin | CFrame | The origin point of the mouse ray
-Target | Instance | The object the mouse is pointing at
-TargetSurface | Enum.NormalId | The Enum.NormalId (surface) of the target being pointed at
-TargetFilter | Instance | Object & its descendants the mouse should ignore when raycasting
-ViewSizeX | number | The width of the screen view in pixels
-ViewSizeY | number | The height of the screen view in pixels
-X | number | The X position of the mouse on the screen
-Y | number | The Y position of the mouse on the screen
+| Name          | Type           | Description                                                      |
+|---------------|----------------|------------------------------------------------------------------|
+| type          | string         | The type of the datatype, always "Mouse"                         |
+| Active        | boolean        | Determines if the Mouse can still be used                        |
+| Destroy       | function(self) | Sets the Mouse's Active status to false                          |
+| Hit           | CFrame         | The 3D world position where the mouse is pointing                |
+| Icon          | string         | The mouse cursor icon                                            |
+| Origin        | CFrame         | The origin point of the mouse ray                                |
+| Target        | Instance       | The object the mouse is pointing at                              |
+| TargetSurface | Enum.NormalId  | The Enum.NormalId (surface) of the target being pointed at       |
+| TargetFilter  | Instance       | Object & its descendants the mouse should ignore when raycasting |
+| ViewSizeX     | number         | The width of the screen view in pixels                           |
+| ViewSizeY     | number         | The height of the screen view in pixels                          |
+| X             | number         | The X position of the mouse on the screen                        |
+| Y             | number         | The Y position of the mouse on the screen                        |
 ***
 ## KeyBinding
 BindingService.BindPress(...): KeyBinding  
 BindingService.BindLongPress(...): KeyBinding  
   
 **Details**
-| Name | Type | Description |
-|-|-|-|
-type | string | The type of the datatype, always "KeyBinding"
-Active | boolean | Determines if the function is still binded
-Unbind | function(self) | Unbinds the key to the function
-Fire | function(self) | Triggers the function as if the key was pressed
+| Name   | Type           | Description                                     |
+|--------|----------------|-------------------------------------------------|
+| type   | string         | The type of the datatype, always "KeyBinding"   |
+| Active | boolean        | Determines if the function is still binded      |
+| Unbind | function(self) | Unbinds the key to the function                 |
+| Fire   | function(self) | Triggers the function as if the key was pressed |
   
 # Values
   
@@ -79,32 +79,32 @@ _Taken from [Creator Hub - Rect](https://create.roblox.com/docs/reference/engine
 ## task: table
   
 **This custom task library is similar to roblox's task library, but only contains spawn and wait::**
-| Name | Type | Description |
-|-|-|-|
-spawn | function(function) | Takes in a function and 'spawns' it in a new coroutine
-wait | function(number) | Takes a number and waits until the time equal or higher to the number has passed
+| Name  | Type               | Description                                                                      |
+|-------|--------------------|----------------------------------------------------------------------------------|
+| spawn | function(function) | Takes in a function and 'spawns' it in a new coroutine                           |
+| wait  | function(number)   | Takes a number and waits until the time equal or higher to the number has passed |
   
 ## math: table
   
 **AHSL's math library contains every function/value from Roblox's math library + 4 custom ones:**
-| Name | Type | Description |
-|-|-|-|
-add | function(...) | Adds all the given values together
-subtract | function(...) | Subtracts all the given values together
-multiply | function(...) | Multiplies all the given values together
-divide | function(...) | Divides all the given values together
-... | function, number | [Roblox's math library](https://create.roblox.com/docs/reference/engine/libraries/math)
+| Name     | Type | Description |
+|----------|------------------|------------------------------------------|
+| add      | function(...)    | Adds all the given values together       |
+| subtract | function(...)    | Subtracts all the given values together  |
+| multiply | function(...)    | Multiplies all the given values together |
+| divide   | function(...)    | Divides all the given values together    |
+| ...      | function, number | [Roblox's math library](https://create.roblox.com/docs/reference/engine/libraries/math)                    |
   
 ## table: table
   
 **AHSL's table library contains every function/value from Roblox's table library + 4 custom ones:**
 | Name | Type | Description |
 |-|-|-|
-new | function(...) | Creates a new table with all the given values
-set | function(t, Key, Value) | Sets a value with given Key in a table
-get | function(t, Key) | Gets a value in a table by using the given Key
-len | function(t) | Returns the length of the array, dictionaries will always return 0
-... | function| [Roblox's table library](https://create.roblox.com/docs/reference/engine/libraries/table)
+| new | function(...) | Creates a new table with all the given values
+| set | function(t, Key, Value) | Sets a value with given Key in a table
+| get | function(t, Key) | Gets a value in a table by using the given Key
+| len | function(t) | Returns the length of the array, dictionaries will always return 0
+| ... | function| [Roblox's table library](https://create.roblox.com/docs/reference/engine/libraries/table)
   
 ## Enum: Enums
   
