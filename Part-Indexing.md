@@ -620,3 +620,78 @@ Ungroups all parts with the specified Index
 
 Ungroups all parts with the specified Index
   
+## :indexmodel
+
+`:applyindextomodel, :imodel`
+| Parameter | Description |
+|-|-|
+| Primary Index | Number from 1-100000 |
+| Secondary Index | Number from 1-100000: The parts inside the models from the Primary Index will get indexed as the Secondary Index except the original Primary Index part |
+| Include Primary Index? | true or false: If the Secondary Index will also be applied to the original Primary Index parts |
+
+Applies Secondary Index to all parts present in models with Primary Index
+  
+## :movemodel
+
+`:pivotmodel, :movemodelto`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Movement Type | **Relative:** Move based on current position, **Exact:** Move to the exact coordinates in the world |
+| Position | x,y,z or Logic Vector3 Value |
+| (Optional) Use Player Position | true or false: Sets Position to your current position instead |
+
+Moves all models containing a part with specified Index
+  
+## :rotatemodel
+
+`:rotatemodelto`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Rotation Type | **Relative:** Rotate based on current rotation, **Exact:** Rotate to the exact rotation |
+| Rotation | x,y,z or Logic Vector3 Value |
+
+Rotates all models containing a part with specified Index
+  
+## :scalemodel
+
+`:scaleto, :setscale`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Scale | Number: Scales all objects in the model based on this multiplier |
+
+Scales all models containing a part with specified Index
+  
+## :smoothscalemodel
+
+`:smoothscaleto, :smoothsetscale`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Scale | Number: Scales all objects in the model based on this multiplier |
+| (Optional) Interpolation | Number in seconds, duration of the interpolation/tweening |
+| (Optional) Easing Style | [Interpolation Style](https://create.roblox.com/docs/reference/engine/enums/EasingStyle) |
+| (Optional) Easing Direction | [Interpolation Direction](https://create.roblox.com/docs/reference/engine/enums/EasingDirection) |
+
+Smooth scales all models containing a part with specified Index
+  
+## :weldmodel
+
+`:weldto, :weldtolast, :weld`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Welds all parts inside models containing a part with specified Index
+  
+## :breakwelds
+
+`:unweld, :nowelds`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+
+Breaks the wleds of all parts inside models containing a part with specified Index
+  
