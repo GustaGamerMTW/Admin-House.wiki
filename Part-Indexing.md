@@ -505,3 +505,14 @@ Set a decal in all parts with the specified Index
 
 Clears all textures from all parts with the specified Index
   
+## :setmesh
+
+`:addmesh`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Index | Number |
+| Index | Number |
+
+Clears all textures from all parts with the specified Index
+  
