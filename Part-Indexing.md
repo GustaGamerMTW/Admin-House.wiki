@@ -369,6 +369,19 @@ Explodes at every part with the specified Index
 
 Turns every part with the specified Index into a damage part which deals damage upon touch
   
+## :applyvelocity
+
+`:dpart`
+| Parameter | Description |
+|-|-|
+| Index | Number from 1-100000 |
+| Velocity | x,y,z or Logic Vector3 Value|
+| Max Force | Number |
+| Power | Number |
+| Duration | Duration in seconds |
+
+Adds a Velocity object to all parts with the specified Index. [More info](https://create.roblox.com/docs/reference/engine/classes/BodyVelocity#properties)
+  
 ## :pointlight
 
 `:lightpart`
