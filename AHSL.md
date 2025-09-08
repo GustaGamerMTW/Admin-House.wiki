@@ -267,6 +267,7 @@ _Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495
 |-|-|-|
 Create | function(RigType: string, Position, NPCName) | Creates an NPC
 WalkToPosition | function(NPC, Position, [AgentParameters?](https://create.roblox.com/docs/reference/engine/classes/PathfindingService#CreatePath), KeepTrying?) | Attempts to make the NPC walk to the desired Position, with optional AgentParameters and optional KeepTrying boolean
+DisplayBubble | function(Players to display to: table or Player, Part Or Character, Text: string) | Displays a Chat Bubble above the Part or Character's head only to the provided players, if you don't provide players then all players will see the bubble: function(Part Or Character, Text)
 <!-- ENDOFTABLEREQUIRED -->
   
 ## PartIndexing: table
