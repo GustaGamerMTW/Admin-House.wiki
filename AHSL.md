@@ -270,7 +270,7 @@ _Requires [Extra Features Expansion](https://www.roblox.com/game-pass/1062053495
 |-|-|-|
 Create | function(RigType: string, Position, NPCName) | Creates an NPC
 WalkToPosition | function(NPC, Position, [AgentParameters?](https://create.roblox.com/docs/reference/engine/classes/PathfindingService#CreatePath), KeepTrying?) | Attempts to make the NPC walk to the desired Position, with optional AgentParameters and optional KeepTrying boolean
-DisplayBubble[ᴰᴱⱽ](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#DEV) | function(Players to display to: table or Player, Part Or Character, Text: string) | Displays a Chat Bubble above the Part or Character's head only to the provided players, if you don't provide players then all players will see the bubble: function(Part Or Character, Text)
+DisplayBubble | function(Players to display to: table or Player, Part Or Character, Text: string) | Displays a Chat Bubble above the Part or Character's head only to the provided players, if you don't provide players then all players will see the bubble: function(Part Or Character, Text)
 <!-- ENDOFTABLEREQUIRED -->
   
 ## PartIndexing: table
@@ -295,6 +295,15 @@ GetPartsWithIndex | function(Number) | Returns a table with every part that has 
 |-|-|-|
 BindPress | function(Enum.KeyCode, Function): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed
 BindLongPress | function(Enum.KeyCode, Function, Duration?): [KeyBinding](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#KeyBinding) | Binds the Function to when the Key is pressed for a minimum amount of time
+<!-- ENDOFTABLEREQUIRED -->
+
+## SoundAPI[ᴰᴱⱽ](https://github.com/GustaGamerMTW/Admin-House/wiki/AHSL#DEV): table
+
+**AHSL's custom Sound API which allows you to create and edit sounds**
+<!-- STARTOFTABLEREQUIRED -->
+| Name | Type | Description |
+|-|-|-|
+? | ? | ?
 <!-- ENDOFTABLEREQUIRED -->
   
 # Functions
